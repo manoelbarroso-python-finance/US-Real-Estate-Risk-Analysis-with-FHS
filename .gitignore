@@ -1,0 +1,15 @@
+# --- Chaves de API e Segredos ---
+# Ignora TODOS os arquivos .env
+*.env
+
+# --- Arquivos de Ambiente Python ---
+# Pasta de ambiente virtual
+venv/
+.venv/
+
+# --- Arquivos de Cache do Python ---
+__pycache__/
+*.pyc
+
+# --- Arquivos do Jupyter ---
+.ipynb_checkpoints/

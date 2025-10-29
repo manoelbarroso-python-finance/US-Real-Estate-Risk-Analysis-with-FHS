@@ -1,0 +1,17 @@
+# --- Bibliotecas Principais ---
+pandas
+numpy
+matplotlib.pyplot
+statsmodels
+seaborn
+pandas_datareader.data
+arch
+scipy.stats
+datetime
+edhec_risk_kit
+yfinance
+Tiingo API
+python-dotenv
+
+# --- Ambiente ---
+jupyterlab
