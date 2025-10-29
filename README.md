@@ -5,6 +5,13 @@ This project demonstrates the limitations of standard VaR models (Parametric, Hi
 
 The core of this analysis is a **2020 COVID-19 stress test**, which proves the superiority of the adaptive FHS model during extreme market volatility.
 
+## Quick Access
+
+For an interactive analysis or to view the fully rendered notebook, use the links below:
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/manoelbarroso-python-finance/US-Real-Estate-Risk-Analysis-with-FHS/blob/main/real_estate_fhs_analysis.ipynb)
+[![View with nbviewer](https://img.shields.io/badge/View%20with-nbviewer-orange?logo=jupyter)](https://nbviewer.jupyter.org/github/manoelbarroso-python-finance/US-Real-Estate-Risk-Analysis-with-FHS/blob/main/real_estate_fhs_analysis.ipynb)
+
 ## Key Questions Answered
 1.  Are VNQ returns normal? (Spoiler: No)
 2.  Can we detect volatility clustering (heteroscedasticity)? (Spoiler: Yes)
